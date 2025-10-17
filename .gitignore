@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment files
+.env
+venv/
+*.venv
+
+# Django files you don’t want to track
+db.sqlite3
+media/
+
+# IDE/editor files
+.vscode/
+*.swp
